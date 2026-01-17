@@ -54,7 +54,7 @@
     "react-dom": "^18.2.0",
     "react-native": ">=0.71.0",
     "react-test-renderer": "^18.2.0",
-    "rollup": "^2.75.4"
+    "rollup": "^2.79.2"
   },
   "engines": {
     "node": ">=16.0.0",
